@@ -1,0 +1,23 @@
+.page1{ 
+    text-align: center; 
+    color: white ;
+    background-color: black;
+} 
+
+.imagi1{  
+    text-align: center;
+}
+.imagi{
+      width: 50px; 
+      float: right;
+      margin-right:1000px; 
+} 
+
+h1{ 
+    text-align: center;
+} 
+
+.imagi2{ 
+    text-align: center; 
+    background-color: blueviolet;
+}
